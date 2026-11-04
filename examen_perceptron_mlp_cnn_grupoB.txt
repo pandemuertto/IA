@@ -1,0 +1,223 @@
+           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+            EXAMEN TEÓRICO — PERCEPTRÓN, MLP Y CNN (GRUPO B)
+
+                            Eduardo Alcaraz
+           ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+1 Datos del alumno
+══════════════════
+
+  ━━━━━━━━━━━
+   Nombre   Nadia Paola Ramirez Tovar 
+   Grupo   B 
+   Fecha    03/11/2026 
+  ━━━━━━━━━━━
+
+
+2 Pregunta 1 — Por qué no basta “una sola neurona”
+══════════════════════════════════════════════════
+
+  1. Resume el funcionamiento de un perceptrón como “regla de decisión”.
+  2. Explica la noción de *frontera lineal* sin escribir fórmulas.
+  3. Da un ejemplo (aunque sea inventado) donde esa frontera *no*
+     alcanza.
+
+
+2.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. Un perceptron como "regla de decision" nos sirve para decidir si un objeto es de cierta clase, su
+	funcionamiento radica en 3 niveles principalmente, primero necesita una inicialización en donde se asignan 	valores, después se evalúan esos valores con la función de activación que nos permite evaluarlo contra un umbral
+	(que usualmente es 0), después se compara la salida obtenida con la etiqueta que se esperaba para calcular el 	error, por ultimo se ajustan los pesos para corregir el error.
+	2. 
+	3. 
+  └────
+
+
+3 Pregunta 2 — CNN: de píxeles a mapas
+══════════════════════════════════════
+
+  1. ¿Qué problema de *estructura espacial* ignora un MLP si aplana la
+     foto?
+  2. ¿Qué significa que un mismo filtro se aplique en toda la imagen?
+  3. Además de clasificación de objetos, cita *dos* usos donde la CNN
+     encaja bien.
+
+
+3.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. 
+	2. Cuando un mismo filtro se aplica en toda la imagen significa que el modelo se mantendrá en una sola medida o 	tamaño.
+	3. Las CNN encajan bien cuando necesitamos que un modelo tenga un campo visual definido, como detectar el rostro de alguien o reconocer su rostro,
+	también suele usarse seguido en diagnósticos medicos. 
+
+  └────
+
+
+4 Pregunta 3 — Softmax, clases y decisiones
+═══════════════════════════════════════════
+
+  1. Diferencia un problema *binario* de uno *multiclase* en términos de
+     salida de la red.
+  2. ¿Qué lectura le das a las probabilidades que produce un softmax?
+  3. Imagina tres carpetas de imágenes (tres riesgos o tres animales):
+     ¿qué arquitectura de *salida* usarías y por qué?
+
+
+4.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. Un binario es para clasificar componentes linealmente separables (como cuando necesitas una linea pueda separar las dos clases),
+	uno multicapa es cuando puede existir problemas variados o que se interponen entre si.
+	2. Las lecturas que traduce el softmax es que tanto están relacionados los resultados del modelo con las etiquetas esperadas
+	3. 
+  └────
+
+
+5 Pregunta 4 — MLP: profundidad con sentido
+═══════════════════════════════════════════
+
+  1. ¿Qué ganas al apilar capas densas con activaciones no lineales?
+  2. ¿Qué riesgo aparece si la red es *demasiado* grande para tus datos?
+  3. Relaciona “capa oculta” con la idea de aprender representaciones
+     intermedias (en palabras simples).
+
+
+5.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. 
+
+  └────
+
+
+6 Pregunta 5 — Entrenamiento sin magia
+══════════════════════════════════════
+
+  1. Explica qué es una *época* a nivel intuitivo.
+  2. ¿Hacia qué “objetivo” se mueven los pesos cuando hablamos de
+     minimizar el error?
+  3. Si el learning rate es absurdo (muy grande o muy chico), ¿qué
+     síntomas conceptuales esperarías?
+
+
+6.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. Una época es una ronda en la que se entrena un modelo, dependiendo de las rondas, son las veces en que se
+	se va a estar ajustando el modelo
+	2. Los pesos se mueven hacia el radio de aprendizaje que va ajustando los pesos para que minimicen los errores
+	3. 
+
+  └────
+
+
+7 Pregunta 6 — Bloques de una CNN
+═════════════════════════════════
+
+  Sin matemáticas, di el papel de cada pieza:
+  1. Kernel / filtro convolucional
+  2. Función de activación después de conv
+  3. Max pooling
+  4. Capa densa + softmax al final de un clasificador
+
+
+7.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. El kernel es el encargado de recorrer los pixeles de una imagen para generar nuestro dataset, dependiendo de 	si vamos a trabajar en escala de grises o con RGB, de eso dependerá la cantidad de canales requeridas.
+	2. Nos permite evaluar los pesos contra el umbral
+	3. Maximiza los resultados, se queda con los resultados mas altos o relevantes
+	4. Softmax es una función de activación que permite evaluar los resultados.
+
+  └────
+
+
+8 Pregunta 7 — XOR y la historia del aprendizaje
+════════════════════════════════════════════════
+
+  1. ¿Por qué XOR se volvió un “contraejemplo” famoso?
+  2. ¿Qué elemento de un MLP permite patrones que no son una sola línea?
+  3. ¿En qué tipo de tabla/problema del mundo real seguirías usando algo
+     tan simple como un perceptrón o un modelo lineal?
+
+
+8.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. Porque el dataset es incongruente
+
+  └────
+
+
+9 Pregunta 8 — De lo simple a lo abstracto en visión
+════════════════════════════════════════════════════
+
+  1. Contrasta lo que buscan capas tempranas vs capas profundas en una
+     CNN.
+  2. ¿Qué intuición da eso para *transfer learning* (aunque no lo hayas
+     programado)?
+  3. ¿Cuándo sospecharías que tu CNN es “profunda de más” para el
+     dataset del curso?
+
+
+9.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌────
+
+  └────
+
+
+10 Pregunta 9 — Análisis: matching problema → modelo
+════════════════════════════════════════════════════
+
+  Elige *Perceptrón/lineal* / *MLP* / *CNN* (una opción) y justifica en
+  una frase:
+
+  1. Predecir “compra / no compra” con edad, ingreso y visitas a la web
+     (columnas numéricas).
+  2. Detectar si hay un gato en una foto.
+  3. Aproximar una frontera “curva” o a trozos en datos 2D tabulares.
+  4. ¿CNN es la herramienta natural para predecir la siguiente palabra
+     de un párrafo? Justifica y nombra una familia del curso más
+     adecuada (RNN/Transformer a nivel nombre).
+
+
+10.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. 
+	2. CNN
+	3. 
+	4.
+
+  └────
+
+
+11 Pregunta 10 — Análisis: auditoría de un equipo
+═════════════════════════════════════════════════
+
+  Un equipo entrega un modelo “muy preciso” en su laptop y falla con
+  datos nuevos.
+
+  1. ¿Qué diagnósticos conceptuales harías *antes* de tocar
+     hiperparámetros al azar?
+  2. Pide *dos* evidencias que deberían mostrar en la defensa (curvas,
+     separación train/val, ejemplos de error, etc.).
+  3. Redacta *tres* preguntas tuyas para comprobar si saben cuándo usar
+     perceptrón, MLP o CNN (distintas a las del Grupo A si las conoces).
+
+
+11.0.1 Respuesta
+╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+
+  ┌──── 1. Tiene que ver con el dataset con el que hayan entrenado el modelo, porque dependiendo de eso puede que no  	coincidan los datos nuevos con las características/etiquetas que usamos para entrenar el modelo.
+	2. 
+	3. Cuando entrenaste el modelo, cuales etiquetas definiste para realizar el dataset 
+	Que funciones de activación utilizaste para el modelo
+	Cuantas capas de filtros de convolución utilizaste
+
+  └────
