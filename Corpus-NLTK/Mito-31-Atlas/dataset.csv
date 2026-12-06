@@ -1,0 +1,23 @@
+archivo,etiqueta,fuente_principal
+true/true_01.txt,true,NASA (science.nasa.gov); CBS News; Fox13
+true/true_02.txt,true,NASA; Hubble; JWST (via Fox13 y divulgacion)
+true/true_03.txt,true,NASA; CBS News; 828newsnow
+true/true_04.txt,true,NASA; Fox13
+true/true_05.txt,true,Newsweek; IFLScience; arXiv:2510.25035
+true/true_06.txt,true,Fox13 (conferencia NASA nov 2025)
+true/true_07.txt,true,Space.com; Live Science; Watchers
+true/true_08.txt,true,SBS; BGR; Holistic News
+true/true_09.txt,true,SBS; recapio (analisis de A. Petrov)
+true/true_10.txt,true,828newsnow; IBTimes
+true/true_11.txt,true,news.az; Starlust
+fake/fake_01.txt,fake,INVENTADO POR IA ( encubrimiento)
+fake/fake_02.txt,fake,INVENTADO POR IA ( maniobra/zigzag)
+fake/fake_03.txt,fake,INVENTADO POR IA ( mensaje alienigena)
+fake/fake_04.txt,fake,INVENTADO POR IA ( catastrofe + venta)
+fake/fake_05.txt,fake,INVENTADO POR IA ( foto filtrada)
+fake/fake_06.txt,fake,INVENTADO POR IA ( cadena de mensajes)
+fake/fake_07.txt,fake,INVENTADO POR IA ( desaparicion)
+fake/fake_08.txt,fake,INVENTADO POR IA ( estudio secreto)
+fake/fake_09.txt,fake,INVENTADO POR IA ( clickbait)
+fake/fake_10.txt,fake,INVENTADO POR IA ( ataque toxico)
+fake/fake_11.txt,fake,INVENTADO POR IA ( profecia)
